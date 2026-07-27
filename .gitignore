@@ -1,0 +1,6 @@
+﻿build/
+*.vcd
+*.hex
+*.elf
+*.o
+
