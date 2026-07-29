@@ -8,7 +8,8 @@ A clean, minimal implementation of the **RISC-V RV32I** base integer instruction
 - **MMIO Support**: Includes basic Memory-Mapped I/O for UART (TX) and GPIO (LEDs).
 
 ## Architecture
-![RV32I Architecture Diagram](arch.jpeg)
+<img width="588" height="800" alt="arch" src="https://github.com/user-attachments/assets/f2eb9bc2-7a22-454e-9af4-e340c0e8b306" />
+<img width="600" height="900" alt="diagram" src="https://github.com/user-attachments/assets/7ca2a0c8-23e1-43d9-91a4-8964586a7397" />
 
 ## Project Structure
 - `rtl/`: Core Verilog source files (the CPU itself).
